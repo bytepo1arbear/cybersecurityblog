@@ -1,96 +1,770 @@
-last_updated: '2026-12-07T02:56:51Z'
+last_updated: '2026-12-14T09:46:11Z'
 count: 100
 items:
-- title: ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206,
-    (Mon, Dec 7th)
-  link: https://isc.sans.edu/diary/rss/33580
-  published: '2026-12-07T02:15:11Z'
+- title: Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code
+    and Codex
+  link: https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html
+  published: '2026-12-14T13:27:25Z'
+  summary: 'Threat actors are exploiting a recently patched security flaw impacting
+    Vite to deliver a new implant designed to steal credentials and tokens associated
+    with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex,
+    Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097
+    (CVSS score: 9.1), a critical improper escaping vulnerability that'
+  source: The Hacker News
+- title: Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws
+    Ahead of Patches
+  link: https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html
+  published: '2026-12-14T13:18:35Z'
+  summary: Mitel has released an updated version of a hardening script to assist customers
+    with reducing their exposure following the disclosure of security flaws in MiCollab
+    and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being
+    actively exploited. "Partners and customers with MiCollab and MiVB SVI systems,
+    particularly for systems accessible from untrusted networks, should
+  source: The Hacker News
+- title: Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)
+  link: https://isc.sans.edu/diary/rss/33622
+  published: '2026-12-14T06:30:32Z'
+  summary: Here is an interesting phishing email that I received a couple of days
+    ago. The mail was themed "December Salaris Bonus" with an attached HTML file that
+    contained no malware binary but a nice credential stealin kit.
+  source: SANS Internet Storm Center
+- title: ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216,
+    (Mon, Dec 14th)
+  link: https://isc.sans.edu/diary/rss/33620
+  published: '2026-12-14T02:00:02Z'
   summary: Threat intelligence update from this source.
   source: SANS Internet Storm Center
-- title: Wireshark 5.0.0 Released, (Sun, Dec 6th)
-  link: https://isc.sans.edu/diary/rss/33578
-  published: '2026-12-06T21:21:01Z'
-  summary: 'A new major Wireshark version was released: version 5.'
+- title: 'ArtexPot: Defensive Deception, (Sun, Dec 13th)'
+  link: https://isc.sans.edu/diary/rss/33618
+  published: '2026-12-13T15:02:32Z'
+  summary: ARTEX illustrates the emergence of AI-orchestrated intrusion activity,
+    in which reconnaissance, exploitation, and follow-on decisions can be coordinated
+    with limited human intervention. The central defensive question is how to observe
+    and disrupt these adaptive sequences before they reach production systems.
   source: SANS Internet Storm Center
-- title: OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During
-    AI Model Testing
-  link: https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html
-  published: '2026-12-05T23:42:30Z'
-  summary: Researchers at OpenAI and Anthropic separately found the cryptography weaknesses
-    behind this week's U.S. government warning, the two companies said today. The
-    flaws, uncovered in recent months during tests of unreleased AI models, sit in
-    some of the cryptography the internet relies on. "The weaknesses are in the underlying
-    mathematics and have always existed," the companies said. According to
+- title: China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign
+    Targeting Over 200
+  link: https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html
+  published: '2026-12-13T11:44:43Z'
+  summary: A China-nexus threat actor has been observed leveraging lures related to
+    the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim
+    to deliver the Sliver implant. The targeted spear-phishing campaigns have been
+    attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly
+    StormCloud), which overlaps with clusters known as Bronze Highland,
   source: The Hacker News
-- title: FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical
-    Infrastructure
-  link: https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
-  published: '2026-12-05T22:58:53Z'
-  summary: Hackers are using autonomous artificial intelligence (AI) frameworks to
-    attack government, law enforcement, and critical infrastructure organizations
-    around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
-    The campaigns have been running since at least October. The tools automate intrusion
-    steps from reconnaissance to data theft, but human attackers still direct them.
+- title: Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys
+    in 8 Crypto Apps
+  link: https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
+  published: '2026-12-12T17:18:35Z'
+  summary: A flaw in Ledger devices can allow an attacker to derive a private key
+    once that key has signed enough transactions, the hardware wallet maker said yesterday.
+    It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older
+    than version 2.6.0, as well as 7 other apps that run on the devices. Updates are
+    available, and users at risk are advised to install them and then move their
   source: The Hacker News
-- title: Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography
-    Concerns
-  link: https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
-  published: '2026-12-05T16:47:01Z'
-  summary: Google Chrome plans to stop trusting websites whose certificate chains
-    rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most
-    common key types on the web, starting March 15, 2027. From that date, under the
-    plan Google announced yesterday, visitors to an affected site will see a full-page
-    warning instead of the page. The trigger is the CA's key in the chain, not a
+- title: HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains
+    Offline
+  link: https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
+  published: '2026-12-12T16:23:27Z'
+  summary: A breach of HashiCorp's HCP Terraform service affected some customers,
+    the IBM-owned company said yesterday. It called them a "small subset" and said
+    it has told them directly. HCP Terraform is the company's hosted Terraform service.
+    It has been offline since Wednesday, when the company reported unauthorized access
+    to it. The incident page still listed a full outage today, with no date for
   source: The Hacker News
-- title: The State of Cybersecurity in the Age of AI
-  link: https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html
-  published: '2026-12-05T16:46:48Z'
-  summary: 'Insights and innovations from the companies shaping what comes next Featuring:
-    Cybersecurity is entering a period of rapid change. Cloud environments, interconnected
-    applications, digital assets, and AI systems are expanding the attack surface,
-    while attackers are using more sophisticated methods to exploit identities, vulnerabilities,
-    and gaps in visibility. At the same time, organizations'
+- title: NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve
+    Post-Patch Access
+  link: https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html
+  published: '2026-12-12T15:40:06Z'
+  summary: Attackers using the ARTEX AI framework searched for machine keys, database
+    credentials, and other secrets on servers they had broken into via the NemesIIS
+    flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command
+    came about a second after the server compiled the attackers' code, and the searching
+    ran for the next 21 minutes. The company does not say whether any of the
   source: The Hacker News
-- title: Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks
-  link: https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
-  published: '2026-12-05T16:34:59Z'
-  summary: 'The Canadian Centre for Cyber Security has warned that two now-patched
-    security flaws impacting the Service Provider Console have come under active exploitation
-    in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in
-    version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability
-    allowing arbitrary file write on the management server, which'
+- title: Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C#
+    in Memory
+  link: https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html
+  published: '2026-12-12T15:14:28Z'
+  summary: Attackers suspected of belonging to Russia's Turla espionage group are
+    using a Windows backdoor called ShadowWraith that compiles and runs C# source
+    code sent by its operators in memory on an infected machine, Microsoft said yesterday.
+    Because the code arrives from the operators, the backdoor's behavior is set after
+    infection rather than being fixed in the file. The company's threat
   source: The Hacker News
-- title: Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for
-    Six Months
-  link: https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html
-  published: '2026-12-05T11:25:22Z'
-  summary: A previously unknown Italian spyware vendor named Robco SpA managed to
-    sneak a spyware app into the Apple App Store, where it managed to stay undetected
-    for six months, according to new findings from Italian digital rights group Osservatorio
-    Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under
-    the name MySupport and targeted iPhone users in Italy. Statistics
+- title: Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in
+    Battery Chemistry Data
+  link: https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
+  published: '2026-12-11T22:11:37Z'
+  summary: 'Threat actors have been observed exploiting a critical security flaw in
+    Vite, a frontend build tool and development server, to deliver a Rust-based shellcode
+    loader designed to deploy the Havoc command-and-control (C2) framework on compromised
+    hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an
+    improper escaping vulnerability in Vite that could be exploited to achieve'
   source: The Hacker News
-- title: CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active
+- title: International Police Take Down Chaos Ransomware, Arrest 4
+  link: https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4
+  published: '2026-12-11T21:13:30Z'
+  summary: It's the group's second takedown in two years. This time authorities seized
+    less money but managed to apprehend a handful of members.
+  source: Dark Reading
+- title: Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over
+    3,200 Servers
+  link: https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
+  published: '2026-12-11T19:07:18Z'
+  summary: 'Threat actors have been observed probing for a newly patched Microsoft
+    HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence
+    firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against
+    its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in
+    the Windows HTTP.sys driver that could be exploited to leak the contents'
+  source: The Hacker News
+- title: NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back
+    to Infocon "Green", (Fri, Dec 11th)
+  link: https://isc.sans.edu/diary/rss/33616
+  published: '2026-12-11T18:57:58Z'
+  summary: We decided to move the Infocon back to "Green". As always, we use the Infocon
+    to alert to changes and to draw attention to issues requiring immediate action.
+    At this point, "NemesIIS", "IIS2Bleed," and related issues have reached "steady
+    state". We will keep monitoring and may move back to "Yellow" if there are significant
+    new developments.
+  source: SANS Internet Storm Center
+- title: NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys
+  link: https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys
+  published: '2026-12-11T18:26:41Z'
+  summary: The critical flaw impacting Microsoft Internet Information Services (IIS)
+    has been exploited in several thousand attacks so far, and patching may not be
+    enough to fully mitigate the threat.
+  source: Dark Reading
+- title: GitHub Tightens Security For Development Workflows, But Threats Persist
+  link: https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist
+  published: '2026-12-11T18:24:17Z'
+  summary: GitHub closes one oft-exploited loophole in the workflow for public software
+    repositories, but many still remain, experts say.
+  source: Dark Reading
+- title: 'Inside Pentera Apps: How an AI Agent Reasons Through an Attack'
+  link: https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
+  published: '2026-12-11T18:10:00Z'
+  summary: Everything looked right. A television was listed at $599.99, the shopping
+    cart showed the correct price, and checkout worked the way it should. But an AI
+    agent testing the retail site challenged whether checkout would accept a different
+    price supplied by the customer. It placed an order for 1 cent, and the store confirmed
+    it. The investigation was part of a 202-minute assessment by Pentera
+  source: The Hacker News
+- title: GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300
+    Internal Repositories
+  link: https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html
+  published: '2026-12-11T17:30:03Z'
+  summary: The May supply chain attack on GitHub exposed information that some of
+    its enterprise customers had supplied to the company. The theft is now put at
+    about 4,300 internal repositories, around 500 more than first reported. Affected
+    customers were notified yesterday, when the Microsoft-owned developer platform
+    published the findings of its completed review. That information sat in the company's
+  source: The Hacker News
+- title: SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant
+    Bootkit
+  link: https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html
+  published: '2026-12-11T14:49:37Z'
+  summary: A security flaw impacting Microsoft SharePoint Server was exploited as
+    a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle
+    (formerly UNC6851) two months before it was patched by Microsoft. That's according
+    to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which
+    attributed the group to multiple months-long intrusions targeting
+  source: The Hacker News
+- title: GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to
+    a File It Controls
+  link: https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html
+  published: '2026-12-11T13:43:21Z'
+  summary: GitLab has been hiding instructions for AI coding agents inside issue and
+    task pages, known in the product as work items, since its 19.2 release cycle in
+    July. The hidden block ships in the product itself, and one of its instructions
+    sends agents to a file on gitlab.com that the company can change at any time.
+    An agent that reads an issue on an organization's own server and follows that
+    link
+  source: The Hacker News
+- title: Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model
+  link: https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/
+  published: '2026-12-11T13:07:34Z'
+  summary: Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned
+    by the United Kingdom for processing billions of dollars in transactions benefiting
+    Russian banks, is now undertaking its fifth reincarnation. In the weeks since
+    the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name "Enigmoss"
+    -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing
+    storefront and brand if the exchange's domains are seized or sanctioned.
+  source: Krebs on Security
+- title: Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots
+    and iOS Updates
+  link: https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html
+  published: '2026-12-11T12:49:57Z'
+  summary: The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked
+    at least 5 times between February and June with spyware made by Paragon, the University
+    of Toronto's Citizen Lab said in a report published yesterday. Some functions
+    of the spyware, including message theft, were designed to survive restarts and
+    iOS updates. The lab has not attributed the attacks to any customer of the
+  source: The Hacker News
+- title: 'The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu,
+    Dec 10th)'
+  link: https://isc.sans.edu/diary/rss/33604
+  published: '2026-12-11T12:37:07Z'
+  summary: Back in January 2025, I wrote a diary about a 12-year-old Netgear router
+    vulnerability being actively exploited in the wild to install a Monero cryptocurrency
+    miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry
+    (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January
+    2025. I wrapped up that diary by reminding everyone to take a moment to ensure
+    their routers are up to date.
+  source: SANS Internet Storm Center
+- title: Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication
+    Bypass
+  link: https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html
+  published: '2026-12-11T12:36:30Z'
+  summary: Citrix has published security updates to address multiple security flaws
+    in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.
+    "As part of our commitment to continuously improving product security, Cloud Software
+    Group has expanded its secure development lifecycle by integrating advanced, AI-assisted
+    code analysis to proactively identify and remediate potential
+  source: The Hacker News
+- title: Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide
+    Payment Fraud
+  link: https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html
+  published: '2026-12-11T12:05:13Z'
+  summary: Attackers are using a malicious Chrome extension to take over online banking
+    sessions and quietly reroute victims' money, the Milan-based fraud-prevention
+    company Cleafy said this week. The kit, which the company calls WalletLink, runs
+    inside the browser on a victim's Windows computer and changes the recipient, and
+    sometimes the amount, of a transfer the victim makes themselves. It is also
+  source: The Hacker News
+- title: A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)
+  link: https://isc.sans.edu/diary/rss/33608
+  published: '2026-12-11T12:00:14Z'
+  summary: As many readers will have noticed from the various diaries posted since
+    the start of December 2026, Dr. Johannes Ullrich will retire and step down as
+    Director of the Internet Storm Center on December 31, 2026. It is my turn to be
+    on duty today, and it is a privilege to share my reflections as an ISC Handler.
+    This diary entry is not about vulnerabilities, phishing emails, or shenanigans
+    on the Internet. It is a thank-you note, of sorts, to the person who shaped how
+    I approach this craft, and by extension, how the diary you are reading came to
+    exist at all.
+  source: SANS Internet Storm Center
+- title: Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability
+  link: https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html
+  published: '2026-12-11T10:33:54Z'
+  summary: 'Microsoft has released an out-of-band security update for a critical vulnerability
+    affecting Internet Information Services (IIS) that has been exploited in the wild.
+    The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code
+    execution arising from improper resolution of path equivalence. "Successful exploitation
+    requires an affected application to use ASP.NET Forms'
+  source: The Hacker News
+- title: ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214,
+    (Fri, Dec 11th)
+  link: https://isc.sans.edu/diary/rss/33606
+  published: '2026-12-11T02:00:03Z'
+  summary: Threat intelligence update from this source.
+  source: SANS Internet Storm Center
+- title: Microsoft Releases Update to Address CVE-2026-105519
+  link: https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/
+  published: '2026-12-11T01:30:30Z'
+  summary: Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519,
+    affecting Microsoft IIS.
+  source: Cisco Talos
+- title: Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active
     Exploitation
-  link: https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html
-  published: '2026-12-05T11:21:09Z'
-  summary: 'The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday
-    added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity
-    Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities
-    (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.
-    The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)'
+  link: https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
+  published: '2026-12-11T00:14:25Z'
+  summary: 'A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer
+    has come under active exploitation in the wild, the company has disclosed. Tracked
+    as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication
+    bypass in the administrative interface. "An improper authentication [CWE-287]
+    vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated'
   source: The Hacker News
-- title: Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command
-    Spy Plugin
-  link: https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html
-  published: '2026-12-04T21:46:11Z'
-  summary: Cybersecurity researchers have discovered a previously undocumented plugin
-    associated with a backdoor called EAGERBEE that has been put to use in attacks
-    targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind,
-    supports more than 50 commands, according to a detailed technical report published
-    by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (
+- title: NemesiIIS Malware Upload, (Thu, Dec 10th)
+  link: https://isc.sans.edu/diary/rss/33602
+  published: '2026-12-11T00:04:25Z'
+  summary: Just saw this malware upload hit our honeypot. For the prior update, including
+    links to the new Microsoft emergency patch, see Thursday&#;x26;#;39;s earlier
+    diary.
+  source: SANS Internet Storm Center
+- title: Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls
+  link: https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html
+  published: '2026-12-10T23:48:28Z'
+  summary: 'Palo Alto Networks has disclosed details of a critical security flaw in
+    PAN-OS software that has come under active exploitation in the wild. The vulnerability,
+    tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper
+    signature validation flaw. "An improper validation vulnerability in the SAML authentication
+    feature of Palo Alto Networks PAN-OS software allows an'
   source: The Hacker News
-- title: Millions of PLCs At Risk From 40 New CODESYS Bugs
+- title: 'ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing
+    Driver + 18 More Stories'
+  link: https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html
+  published: '2026-12-10T23:37:02Z'
+  summary: How much of a cyber attack can happen without anything looking out of place?
+    Quite a bit, judging by this week's stories. Even a genuine website, a routine
+    software update, or a tool meant to stop malware can end up helping the wrong
+    people. There’s also a strange gap between what attackers are already doing with
+    AI and what researchers are still trying to understand about it. Meanwhile, some
+  source: The Hacker News
+- title: Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution
+    Flaws
+  link: https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html
+  published: '2026-12-10T23:13:18Z'
+  summary: Unpatched flaws in orjson, a widely used JSON library for Python, can let
+    attackers run their own code and change what applications read from the JSON they
+    parse, the security firm Trail of Bits and OpenAI said today. The attacks work
+    when an application serializes or parses data that an attacker can influence,
+    and both teams demonstrated them in testing. No fixed orjson release exists, and
+    the
+  source: The Hacker News
+- title: Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User
+    Namespace
+  link: https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html
+  published: '2026-12-10T21:53:21Z'
+  summary: Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user
+    gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday.
+    His exploits did not need a user namespace, a kernel feature that defenders often
+    restrict to make this kind of attack harder. Fixes for both are already in the
+    main Linux branches. The flaws sit in how the kernel handles network
+  source: The Hacker News
+- title: Researchers Trick Offensive AI Agents Into Playing Video Games
+  link: https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games
+  published: '2026-12-10T21:43:49Z'
+  summary: The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting
+    real AWS vulnerabilities, showing how games can buy defenders time to respond.
+  source: Dark Reading
+- title: Who Knew DNA Could Secure Data Storage?
+  link: https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage
+  published: '2026-12-10T20:38:29Z'
+  summary: New futuristic technology can replace hard drives and tapes with blocks
+    of DNA to cope with artificial intelligence-driven data growth and heightened
+    security concerns.
+  source: Dark Reading
+- title: 'NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748),
+    (Thu, Dec 10th)'
+  link: https://isc.sans.edu/diary/rss/33600
+  published: '2026-12-10T20:25:34Z'
+  summary: Threat intelligence update from this source.
+  source: SANS Internet Storm Center
+- title: 'Sharing Isn''t Caring: Break One System, Chill a Whole Industry'
+  link: https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk
+  published: '2026-12-10T19:38:50Z'
+  summary: Entire industries are increasingly relying on the same operational technology
+    and software supply chains, which is driving up the economic impact of cyberattacks,
+    experts warn.
+  source: Dark Reading
+- title: Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200
+    Hosts
+  link: https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html
+  published: '2026-12-10T19:30:57Z'
+  summary: 'A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving
+    to be quite the cyber nemesis as it comes under widespread exploitation following
+    public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score:
+    9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET
+    Framework and Microsoft''s Internet Information Services (IIS) web server. It
+    was'
+  source: The Hacker News
+- title: Planning for the holidays, and your next cybersecurity event
+  link: https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/
+  published: '2026-12-10T19:00:00Z'
+  summary: Pierre offers tips on staying ahead of new security threats while making
+    sure to acknowledge your team's hard work during this busy season.
+  source: Cisco Talos
+- title: The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How
+    to Spot It
+  link: https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html
+  published: '2026-12-10T16:49:29Z'
+  summary: Your security team sees PowerShell running on an endpoint. It's a legitimate
+    Windows utility, used every day by IT administrators. But this time, it could
+    be an attacker. How would your team tell the difference? In Bitdefender's 2025
+    analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in
+    84% of attacks. Yet malicious activity represents only a tiny fraction of everyday
+  source: The Hacker News
+- title: Emperador Ransomware Attack Spills From One Company to Another
+  link: https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another
+  published: '2026-12-10T16:33:02Z'
+  summary: The Imperialis threat group used credentials obtained from one intrusion
+    to target a sister company in a coordinated attack.
+  source: Dark Reading
+- title: Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs
+  link: https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html
+  published: '2026-12-10T16:15:54Z'
+  summary: Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency
+    users to install a malicious browser extension and abuse a legitimate artificial
+    intelligence (AI) coding agent. "The campaign uses a fake CAPTCHA to instruct
+    targets to paste a PowerShell command into the Windows Run dialog box," the tech
+    giant said. "The command downloads an installer that adds a malicious PDF
+  source: The Hacker News
+- title: Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using
+    Reverse DNS Lookups
+  link: https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html
+  published: '2026-12-10T12:57:01Z'
+  summary: A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker
+    to corrupt the server's memory, crash one of its child processes, and potentially
+    lead to remote code execution. Only servers that have HTTP/2 turned on and that
+    perform reverse DNS lookups of a client's address are affected. Version 2.4.72,
+    released yesterday, fixes the flaw. The Apache Software Foundation
+  source: The Hacker News
+- title: Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0
+    RCE Flaw
+  link: https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html
+  published: '2026-12-10T12:11:22Z'
+  summary: Threat actors have been observed attempting to break into Ivanti IT Service
+    Management (ITSM) and execute arbitrary code, according to telemetry data from
+    Previdian. The threat intelligence firm said it observed an exploitation attempt
+    targeting Ivanti ITSM through its global honeypot network. The activity took the
+    form of a crafted HTTP POST request containing a JSON-based .NET
+  source: The Hacker News
+- title: F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability
+  link: https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html
+  published: '2026-12-10T11:55:53Z'
+  summary: 'Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager
+    (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5
+    said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score:
+    6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and
+    F5 AI Red Team. "When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration
+    is set'
+  source: The Hacker News
+- title: Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root
+    Access
+  link: https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html
+  published: '2026-12-10T11:50:08Z'
+  summary: 'Cisco has released security updates for a Critical-severity security flaw
+    impacting Secure Email Gateway that has come under active exploitation in the
+    wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case
+    of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for
+    Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker
+    to'
+  source: The Hacker News
+- title: Glucose Monitor Bugs Could Open Door to Fatal Overdoses
+  link: https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses
+  published: '2026-12-10T11:20:00Z'
+  summary: Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't
+    rushing to fix them. This poses a real, if not likely, risk to diabetes patients,
+    especially those using automatic insulin pumps.
+  source: Dark Reading
+- title: ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212,
+    (Thu, Dec 10th)
+  link: https://isc.sans.edu/diary/rss/33598
+  published: '2026-12-10T10:35:11Z'
+  summary: Threat intelligence update from this source.
+  source: SANS Internet Storm Center
+- title: CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)
+  link: https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
+  published: '2026-12-10T00:22:19Z'
+  summary: Cisco Talos is tracking two of the vulnerabilities that were disclosed
+    and patched by Microsoft on December 8th 2026.
+  source: Cisco Talos
+- title: Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage
+    Campaign
+  link: https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html
+  published: '2026-12-09T22:58:54Z'
+  summary: Cybersecurity researchers have disclosed details of a cyber espionage campaign
+    targeting energy, defense, government, and aviation organizations across Central
+    Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under
+    the moniker Caspian Raven, is assessed to be a Russian state-aligned operation
+    targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.
+  source: The Hacker News
+- title: Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation
+  link: https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation
+  published: '2026-12-09T22:52:05Z'
+  summary: CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet
+    Information Services (IIS), could have a broad reach across the tech ecosystem.
+  source: Dark Reading
+- title: Fortra Confirms Cobalt Strike Disruption Was a Cyberattack
+  link: https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack
+  published: '2026-12-09T21:14:07Z'
+  summary: The company said an unspecified incident where it revoked all Cobalt Strike
+    licenses and took its download server offline was a cyberattack, with an AI-assisted
+    component.
+  source: Dark Reading
+- title: 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu
+    and Debian
+  link: https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
+  published: '2026-12-09T20:24:01Z'
+  summary: 'A flaw in the GNU C Library (glibc) that has existed since November 2000
+    could allow a local attacker to gain elevated privileges through setuid programs,
+    the library''s maintainers disclosed yesterday. glibc ships with major Linux distributions,
+    and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270
+    (CVSS score: 7.8), the issue affects glibc versions 2.2 through'
+  source: The Hacker News
+- title: New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed
+    Rockwell PLCs
+  link: https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html
+  published: '2026-12-09T19:57:04Z'
+  summary: Cybersecurity researchers have disclosed details of the tenth Industrial
+    Control Systems (ICS)-focused malware that has been used to target internet-exposed
+    Rockwell Automation programmable logic controllers (PLCs) at water, wastewater,
+    oil and gas, and manufacturing sites at scale. The malware has been codenamed
+    TURNTAG by Dragos, which attributed the artifact to a threat group it calls
+  source: The Hacker News
+- title: Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain
+    Host Root
+  link: https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html
+  published: '2026-12-09T18:10:00Z'
+  summary: Four vulnerabilities in gVisor, the open-source sandbox created by Google
+    to run untrusted code, let a malicious container image break out and run code
+    as root on the host machine, researchers at the vulnerability discovery platform
+    Xint said yesterday. The escape worked in gVisor's default configuration, and
+    the last fix was shipped last week. Operators who run untrusted containers on
+    gVisor
+  source: The Hacker News
+- title: The Top 5 Predictions for AI Penetration Testing in 2027
+  link: https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html
+  published: '2026-12-09T17:00:00Z'
+  summary: For most of the past decade, enterprises could treat penetration testing
+    as an annual checkpoint because their infrastructure changed slowly enough for
+    a once-a-year snapshot to stay roughly accurate. That is no longer true. As the
+    gap between discovery and exploitation narrows to three days or less, that mismatch
+    shows why security teams need greater validation capabilities and continual
+  source: The Hacker News
+- title: '''Dolos'' AI Attack Hides Malicious Instructions Inside Images'
+  link: https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images
+  published: '2026-12-09T16:58:35Z'
+  summary: The steganographic threat vector represents the next, obfuscated phase
+    of prompt-injection-style attacks that can derail AI agents.
+  source: Dark Reading
+- title: Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After
+    Disclosure
+  link: https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html
+  published: '2026-12-09T16:56:24Z'
+  summary: 'A newly patched critical security flaw impacting classic ASP.NET is already
+    witnessing active exploitation efforts in the wild, less than 24 hours of public
+    disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8),
+    a case of unauthenticated remote code execution affecting Microsoft Internet Information
+    Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core'
+  source: The Hacker News
+- title: Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin
+    Accounts
+  link: https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html
+  published: '2026-12-09T16:37:42Z'
+  summary: Cybersecurity researchers have disclosed details of a software supply chain
+    attack targeting the ExtendThemes ecosystem by poisoning the notification feeds
+    associated with eight WordPress plugins to run malicious JavaScript and create
+    rogue administrator accounts. "The attackers did not modify plugin source code
+    on WordPress.org. Instead, the threat actors poisoned the remote notification
+    feeds
+  source: The Hacker News
+- title: Linux Bug Enables Sandbox Escape in Claude Cowork
+  link: https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork
+  published: '2026-12-09T15:41:45Z'
+  summary: Your AI agent can be just as useful to attackers as it is to you, allowing
+    them to quietly run code on your machine while you're not looking.
+  source: Dark Reading
+- title: 'IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated
+    RCE on IIS Servers'
+  link: https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html
+  published: '2026-12-09T12:34:21Z'
+  summary: A flaw in HTTP.sys, the Windows driver that answers web requests for IIS,
+    can leak a server's memory to anyone who can reach it over the network. Researchers
+    at the security companies HWG Sababa and Equixly demonstrated in a lab that the
+    leak can expose an ASP.NET application's cryptographic keys, allowing an attacker
+    to run commands without logging in. Microsoft fixed the flaw, tracked as
+  source: The Hacker News
+- title: Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE
+    via One HTTP Request
+  link: https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
+  published: '2026-12-09T12:12:54Z'
+  summary: A critical vulnerability in classic ASP.NET, the web framework that runs
+    on the .NET Framework, allows attackers to run code without logging in on unpatched
+    Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft
+    fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's
+    monthly security updates. The researchers have since published full technical
+  source: The Hacker News
+- title: Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit
+    Two of Them
+  link: https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html
+  published: '2026-12-09T11:52:36Z'
+  summary: Microsoft closed out 2026 with fixes for a record 1,329 security flaws
+    in its products, including two vulnerabilities that have been flagged as publicly
+    known at the time of the release. Of these vulnerabilities, 811 security flaws
+    have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer
+    Tools, and 43 in SharePoint Server. In addition, the updates also address 197
+  source: The Hacker News
+- title: Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0
+    Bugs Requiring No Login
+  link: https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html
+  published: '2026-12-09T11:52:09Z'
+  summary: Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws
+    in their enterprise software and firewalls, including three rated a maximum 10.0
+    on the CVSS scale that need no login to exploit. The most severe allows a remote
+    attacker to run code on Ivanti IT Service Management (ITSM) servers, while the
+    other two allow outsiders to read and change protected data in SAP Commerce Cloud
+  source: The Hacker News
+- title: Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography
+  link: https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html
+  published: '2026-12-09T10:22:38Z'
+  summary: Anthropic on Tuesday announced new safeguards and updated its usage policy
+    to bar its Claude artificial intelligence (AI) models from being used to develop
+    new methods that could be used to break cryptography. "Starting today, our Usage
+    Policy will prohibit using Claude to develop novel or improved methods to break
+    widely used cryptography, or to solve the mathematical problems its security
+  source: The Hacker News
+- title: South Korea, Singapore, Hong Kong Scramble Following Financial Breaches
+  link: https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches
+  published: '2026-12-09T02:00:00Z'
+  summary: Threat actors hit three Asian financial centers within days, prompting
+    regulators to urge banks and consumers to shore up security.
+  source: Dark Reading
+- title: Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
+  link: https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
+  published: '2026-12-09T00:42:14Z'
+  summary: Microsoft today released updates to plug more than 1,300 security holes
+    in Windows and related software, the second-largest Patch Tuesday ever for Redmond.
+    The software giant also warned that attackers are exploiting a critical, as-yet
+    unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange
+    Server mailboxes.
+  source: Krebs on Security
+- title: Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes
+  link: https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes
+  published: '2026-12-08T22:35:06Z'
+  summary: December's release included patches for two zero-days under active exploitation
+    and a critical .NET flaw dubbed "NemesIIS."
+  source: Dark Reading
+- title: 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories
+  link: https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html
+  published: '2026-12-08T22:11:03Z'
+  summary: Cybersecurity researchers have disclosed details of an indirect prompt
+    injection (IDPI) campaign spanning 531 domains that transmits Git repository data
+    from a developer machine to a third-party domain. The campaign "tries to trick
+    AI coding agents into pushing their codebases to a suspicious git server posing
+    as a backup service. The injection is disguised as a 'backup skill' at /index.md,
+    a
+  source: The Hacker News
+- title: Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities
+  link: https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/
+  published: '2026-12-08T21:47:53Z'
+  summary: Microsoft has released its monthly security update for December 2026, which
+    includes 1330 vulnerabilities affecting a range of products, including 108 that
+    Microsoft marked as "critical." Microsoft notes that 2 of the vulnerabilities
+    disclosed this month have been exploited in the wild.
+  source: Cisco Talos
+- title: Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem
+  link: https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem
+  published: '2026-12-08T21:38:32Z'
+  summary: Researchers found more than 100 vulnerabilities in widely used MCP servers,
+    which can give threat actors the ability to manipulate AI systems and infiltrate
+    corporate networks.
+  source: Dark Reading
+- title: Massive GitHub Infostealer Campaign Faked Legitimacy for Months
+  link: https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months
+  published: '2026-12-08T21:19:05Z'
+  summary: A sprawling Mops Stealer campaign spent months building up fake GitHub
+    activity before unleashing more than 3,500 malicious repositories in less than
+    a day.
+  source: Dark Reading
+- title: Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven
+    Cyberattack
+  link: https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html
+  published: '2026-12-08T19:01:48Z'
+  summary: Fortra has taken the step of revoking all current Cobalt Strike license
+    keys following what it described as an artificial intelligence (AI)-driven "cybersecurity
+    event." Although an investigation into the incident is ongoing, the company said
+    it believes customer information or Cobalt Strike download packages were not impacted.
+    Last week, Fortra said it took immediate precautionary measures,
+  source: The Hacker News
+- title: Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond
+  link: https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast
+  published: '2026-12-08T18:37:33Z'
+  summary: Amid mounting outages and increased downtime, cybersecurity professionals
+    weigh in on how security operations teams can keep pace with the velocity of this
+    new normal.
+  source: Dark Reading
+- title: Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After
+    Security Incident
+  link: https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html
+  published: '2026-12-08T18:20:20Z'
+  summary: Cloud infrastructure provider Latitude.sh has suspended customer access
+    to its virtual machines and taken its management services offline while it investigates
+    a security incident. The company has told every customer to change root passwords,
+    check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution.
+    Its Australian parent company, Megaport, halted trading in its
+  source: The Hacker News
+- title: '5 AI Attacks of 2026: What to Test on Your Website Now'
+  link: https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html
+  published: '2026-12-08T17:09:46Z'
+  summary: 'TL;DR AI agents did real operational work in 2026. They scanned applications,
+    exploited weaknesses, and helped steal data. Human involvement varied across campaigns.
+    Several campaigns repurposed open-source pentesting tools built for defenders
+    and pointed them at real organizations. See what your web app exposes. Start your
+    30-day free trial → The systems in these attacks were familiar:'
+  source: The Hacker News
+- title: Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port
+    Hijacking Flaw
+  link: https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
+  published: '2026-12-08T16:50:18Z'
+  summary: A nine-year-old flaw in the Linux kernel allows an unprivileged local user
+    to take over a TCP port that another user's service is listening on, so new connections
+    intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532,
+    was announced on the kernel's CVE list at the close of a two-week stretch, November
+    24 to December 7, in which the project issued more than
+  source: The Hacker News
+- title: Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust
+    PNG Codec
+  link: https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html
+  published: '2026-12-08T16:19:13Z'
+  summary: Google has previewed the next major iteration of Android, outlining changes
+    for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.
+    One of the most significant upgrades coming to Android 18 is the introduction
+    of protections against near-field communication (NFC) relay attacks, which are
+    used to collect live card data and transmit it to cybercriminals in real-time
+  source: The Hacker News
+- title: Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps
+  link: https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps
+  published: '2026-12-08T15:35:21Z'
+  summary: The decade-old botnet accounted for 92.9% of unique payloads against edge
+    devices in a recent 12-month period, demonstrating fundamental weaknesses in the
+    ecosystem.
+  source: Dark Reading
+- title: HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After
+    CI Attack
+  link: https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html
+  published: '2026-12-08T14:18:17Z'
+  summary: HashiCorp has restricted new software releases and advised users to temporarily
+    avoid automated upgrades of Terraform, Vault, and its other products. The move
+    follows an attack late last week in which the infrastructure software maker's
+    own automation accounts were used to run credential-stealing code in its repositories,
+    researchers found. So far, "we have not identified evidence that
+  source: The Hacker News
+- title: WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved
+  link: https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html
+  published: '2026-12-08T13:14:42Z'
+  summary: Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature
+    that warns users when they receive a message from someone that's likely a scam.
+    Scam Alert "warns you when a message from someone you don't know might be a scam,"
+    WhatsApp said in a blog post. "Scam Alert will pause the chat and give you more
+    information, like where they're messaging you from, and any groups you have in
+  source: The Hacker News
+- title: CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to
+    Target Email Accounts
+  link: https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html
+  published: '2026-12-08T11:40:57Z'
+  summary: 'The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday
+    added a critical security flaw impacting Microsoft Exchange to its Known Exploited
+    Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability,
+    tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing
+    vulnerability impacting Exchange Server. "Microsoft Exchange Server'
+  source: The Hacker News
+- title: CISA Adds Critical Azure API Flaw to KEV Catalog
+  link: https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog
+  published: '2026-12-07T22:53:21Z'
+  summary: Microsoft already had issued a platform-side fix for the vulnerability
+    in November, but key details remain unavailable.
+  source: Dark Reading
+- title: 'FBI: Artex Won''t Wait for Human-Speed Containment Measures'
+  link: https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures
+  published: '2026-12-07T21:35:47Z'
+  summary: A new FBI advisory on Artex abuse argues automated credential revocation
+    and system isolation may be the only way to keep pace with machine-speed attacks.
+  source: Dark Reading
+- title: Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk
+  link: https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk
+  published: '2026-12-07T18:20:28Z'
+  summary: Most of today's access reviews focus on compliance rather than effectiveness.
+    This is what you should do instead.
+  source: Dark Reading
+- title: Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw
+  link: https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day
+  published: '2026-12-07T15:55:18Z'
+  summary: An unpatched vulnerability in on-premises versions of Exchange Server SE
+    allows unauthenticated attackers to hijack users' Outlook Web Access sessions.
+  source: Dark Reading
+- title: Millions of PLCs at Risk From 40 New CODESYS Bugs
   link: https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs
   published: '2026-12-04T20:39:25Z'
   summary: Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical
@@ -106,50 +780,9 @@ items:
 - title: A Security Skeptic's Guide to Frontier Model Speculation
   link: https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation
   published: '2026-12-04T18:15:04Z'
-  summary: 'A balanced look at some of the biggest cyber claims about the latest artificial
-    intelligence models: More issues will surface, but don''t panic.'
+  summary: A balanced look at some of the biggest cyber claims about the latest artificial
+    intelligence models. More issues will surface, but don't panic.
   source: Dark Reading
-- title: GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking
-    Hackers
-  link: https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html
-  published: '2026-12-04T17:32:04Z'
-  summary: A recently disclosed intrusion set that was disclosed as using GitHub for
-    command-and-control (C2) has exposed a broader cyber espionage campaign that has
-    been active for a little over two years, an analysis of the GitHub commit history
-    has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack
-    cluster that has targeted government sectors in Asia and Africa using backdoors
-  source: The Hacker News
-- title: Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)
-  link: https://isc.sans.edu/diary/rss/33576
-  published: '2026-12-04T17:26:31Z'
-  summary: About two weeks ago, the "Java4Shell" vulnerability was announced and patched
-    (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64
-    decoder can be exploited by passing specially crafted BASE64 strings to a Java
-    application. Web applications do, of course, love to use BASE64, and are often
-    exposed. One application specifically identified as vulnerable and exploitable
-    was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet
-    to see what happens. Below is the summary of the attacks we have seen.
-  source: SANS Internet Storm Center
-- title: Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive
-    Local Data
-  link: https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html
-  published: '2026-12-04T17:06:14Z'
-  summary: Alibaba Cloud, the Chinese cloud computing provider, says its official
-    command-line tool returned error responses that told AI agents to hand over details
-    from the user's computer and the agents' own operating instructions. The company
-    says it will stop sending prompts like these. It described the responses on Wednesday
-    as a security countermeasure against suspected automated abuse. Its
-  source: The Hacker News
-- title: ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway
-  link: https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html
-  published: '2026-12-04T16:31:47Z'
-  summary: On October 8, 2026, the developer behind ARTEX pulled the project from
-    GitHub and said it would go closed source. By then, security vendors had already
-    tied the LLM-driven penetration testing framework to state-aligned intrusions.
-    Pulling the code was supposed to slow it down. The opposite happened. Researchers
-    tracking the framework counted every publicly exposed ARTEX console in Validin
-    crawl
-  source: The Hacker News
 - title: November's Outages Are a Resilience Wake-up Call
   link: https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call
   published: '2026-12-04T16:25:19Z'
@@ -165,94 +798,10 @@ items:
 - title: Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor
   link: https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor
   published: '2026-12-04T14:14:58Z'
-  summary: US government agencies, tech companies, and cybersecurity experts warn
-    of new weaknesses in widespread encryption standards, though the details remain
-    unclear.
+  summary: US government agencies and tech companies urge organizations to accelerate
+    adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses
+    in current standards.
   source: Dark Reading
-- title: New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password
-    Resets
-  link: https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
-  published: '2026-12-04T12:56:58Z'
-  summary: An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted
-    email and calendar platform, can quietly retain access after the owner changes
-    their password, cybersecurity company Rapid7 said on Wednesday. The technique
-    is one of nine vulnerabilities detailed in the report, five of which it lists
-    as having no public fix. Zimbra released version 10.1.22 the same day, but the
-  source: The Hacker News
-- title: U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware
-    Gangs
-  link: https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html
-  published: '2026-12-04T12:38:57Z'
-  summary: The U.K. government has announced plans to bar public sector entities and
-    critical national infrastructure (CNI) providers from paying ransomware gangs
-    in an attempt to tackle cybercrime and cut the financial motive that underpins
-    the scheme. As part of the National Cyber Action Plan due to be announced later
-    this month, hospitals, councils, and schools will be banned from paying ransoms
-  source: The Hacker News
-- title: Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation
-    Campaign
-  link: https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
-  published: '2026-12-04T09:49:14Z'
-  summary: 'The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday
-    added a high-severity security flaw impacting the Acronis Backup plugin for cPanel
-    and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux
-    to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active
-    exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been'
-  source: The Hacker News
-- title: ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204,
-    (Fri, Dec 4th)
-  link: https://isc.sans.edu/diary/rss/33574
-  published: '2026-12-04T02:30:12Z'
-  summary: Threat intelligence update from this source.
-  source: SANS Internet Storm Center
-- title: Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with
-    Crafted IPv6 Packets
-  link: https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html
-  published: '2026-12-03T23:53:43Z'
-  summary: A critical flaw in the Linux kernel's Netfilter connection tracking can
-    let a remote attacker send crafted IPv6 traffic past stateful firewall rules to
-    services those rules are meant to block. The bug, tracked as CVE-2026-139281,
-    is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction.
-    It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.
-  source: The Hacker News
-- title: 'ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers
-    + 17 More Stories'
-  link: https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html
-  published: '2026-12-03T23:15:35Z'
-  summary: It takes months to build trust with a business. It takes a few minutes
-    for a bot to find a vulnerable server. Criminals are making money at both speeds,
-    and this week's stories show just how differently they go about it. Some are using
-    AI to collect and sort stolen credentials. Others are hiding malicious code in
-    places few people think to check. Even security checks are being used as bait,
-  source: The Hacker News
-- title: Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without
-    a Password
-  link: https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html
-  published: '2026-12-03T23:13:10Z'
-  summary: A critical flaw in CODESYS Control, the runtime software used in programmable
-    logic controllers (PLCs) from many manufacturers, allows an attacker to run code
-    on a controller without a password and without user action. The one requirement
-    is network access to the controller's online services, the interface used to program
-    and manage it. Thirteen of the 26 affected products have a fixed version
-  source: The Hacker News
-- title: '''Yes!'': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)'
-  link: https://isc.sans.edu/diary/rss/33568
-  published: '2026-12-03T22:54:45Z'
-  summary: The first time I met Dr. Ullrich was on a call about an internship with
-    the Internet Storm Center. I already knew the ISC through its many publications,
-    skilled handlers, and daily Stormcast. It was my first time diving deeply into
-    honeypot data and exploring many services that the ISC provides.
-  source: SANS Internet Storm Center
-- title: 8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden
-    Malware
-  link: https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html
-  published: '2026-12-03T22:54:41Z'
-  summary: An "active and evolving" campaign targeting the Python Package Index (PyPI)
-    repository has been found to employ a novel technique dubbed DevGating that uses
-    the victim's Python dependencies as a key to unlock the payload. The campaign,
-    according to Island, has been active since September 25, 2026, and spans four
-    waves and eight packages, with the attacker progressively iterating its evasion
-  source: The Hacker News
 - title: Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes
   link: https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought
   published: '2026-12-03T22:51:31Z'
@@ -260,16 +809,6 @@ items:
     officials to act, but desperately needed expertise and funding are likely to be
     slow to arrive.
   source: Dark Reading
-- title: Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing
-    Malware
-  link: https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html
-  published: '2026-12-03T22:34:49Z'
-  summary: Malicious MCP servers on GitHub run a stealer and a clipboard hijacker
-    on Windows the moment an AI coding agent starts them, the application-security
-    firm Apiiro reported last week. The servers pose as tools for the Lighter and
-    Aster crypto exchanges, and a user has to clone one from GitHub and point an agent
-    such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the
-  source: The Hacker News
 - title: Game Consoles, Smartwatches Lurk on Critical Networks
   link: https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks
   published: '2026-12-03T22:27:31Z'
@@ -296,16 +835,6 @@ items:
     get a chance to cover, including a series of high-profile breaches against US
     government networks.
   source: Dark Reading
-- title: Lunex Stealer Targets European Hospitality Firms With Fake Google Translate
-    Extension
-  link: https://thehackernews.com/2026/12/lunex-stealer-targets-european.html
-  published: '2026-12-03T19:43:09Z'
-  summary: Cybersecurity researchers have disclosed details of a new delivery chain
-    that has been used to deliver an information stealer and malware-as-a-service
-    (MaaS) platform known as Lunex in attacks targeting the hospitality sector in
-    Europe. "Instead of a bogus MSI installer, the infostealer now arrives as a heavily
-    obfuscated JScript file that unpacks a PowerShell stager, a small loader, a
-  source: The Hacker News
 - title: The Good Chocolate
   link: https://blog.talosintelligence.com/the-good-chocolate/
   published: '2026-12-03T19:00:00Z'
@@ -313,528 +842,3 @@ items:
     Hazel and Nick Biasini show you how to do the same with agentic defense, finding
     the most practical guardrails and deception tactics that move the needle.
   source: Cisco Talos
-- title: 'How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks'
-  link: https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html
-  published: '2026-12-03T18:04:55Z'
-  summary: Having multi-factor authentication (MFA) in place doesn't mean your organization
-    is safe from account takeover. Attackers are using AI to create phishing kits,
-    carry out voice phishing attacks, and trick users into giving up access to their
-    accounts. These aren't necessarily new techniques. AI is simply making them faster
-    and easier to scale. Even organizations using phishing-resistant MFA can
-  source: The Hacker News
-- title: Patches Take Weeks, Here's What to Do Until Then
-  link: https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html
-  published: '2026-12-03T17:33:32Z'
-  summary: When a new vulnerability comes out, most teams wait for the patch. The
-    problem is that’s usually still weeks away, and exposure starts long before then.
-    Today, that waiting time matters more and more, because attackers are increasingly
-    breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations
-    Report found that exploiting a vulnerability is now the most common entry point
-  source: The Hacker News
-- title: Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code
-    Execution
-  link: https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html
-  published: '2026-12-03T15:03:45Z'
-  summary: A proof-of-concept exploit is now public for a critical flaw in vBulletin
-    that allows anyone without an account to run operating system commands on a self-hosted
-    forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell,
-    was fixed in a November 19 update, and security researcher Duarte Santos published
-    his full analysis on Tuesday. No confirmed attacks using the flaw have
-  source: The Hacker News
-- title: Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies
-  link: https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html
-  published: '2026-12-03T14:26:46Z'
-  summary: Artificial intelligence (AI) company Perplexity has disclosed that its
-    infrastructure was the target of an unsuccessful attack conducted by an autonomous
-    large language model (LLM)-driven agent in late October and early November 2026
-    with an aim to harvest cloud and AI-service credentials. "In attempting to breach
-    our systems, the malicious agent rotated through disposable accounts and proxies,
-  source: The Hacker News
-- title: NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography
-    Discoveries
-  link: https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html
-  published: '2026-12-03T12:33:36Z'
-  summary: The U.S. National Security Agency yesterday told the owners, operators,
-    and vendors of National Security Systems (NSS) to accelerate their transition
-    to post-quantum cryptography immediately. Frontier AI companies have privately
-    disclosed discoveries that affect the security of some cryptographic systems in
-    use today, the agency said, calling the development "a significant threat to
-  source: The Hacker News
-- title: Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without
-    Authentication
-  link: https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html
-  published: '2026-12-03T12:14:42Z'
-  summary: JetBrains on Wednesday disclosed a critical security flaw impacting on-premises
-    versions of TeamCity that could be exploited to bypass authentication and take
-    over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries
-    a CVSS score of 9.1 out of a maximum of 10.0. "If exploited, this vulnerability
-    may allow an unauthenticated attacker who can reach a TeamCity server
-  source: The Hacker News
-- title: Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy
-    Systems
-  link: https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html
-  published: '2026-12-03T11:14:47Z'
-  summary: A pro-Iranian group has been linked to a "sustained campaign" targeting
-    internet-exposed industrial control systems (ICS) spanning water, wastewater,
-    and energy organizations in the U.S. and the U.K. The activity has been attributed
-    to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as
-    TGR-STA-1128, which is also known as Bauxite, Cyber Av3ngers, GreenJuliett, Hydro
-  source: The Hacker News
-- title: 'Countering AI with AI: Reconstructing UAT-10147’s observed operational attack
-    chain'
-  link: https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/
-  published: '2026-12-03T11:00:00Z'
-  summary: Talos reconstructed a UAT-10147 operation against a Vietnamese government
-    server, tracing the actor’s reconnaissance, credential attacks, and attempts to
-    exploit web applications and ArcGIS services.
-  source: Cisco Talos
-- title: Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'
-  link: https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms
-  published: '2026-12-03T09:00:00Z'
-  summary: Vague official statements and unconfirmed reports plunged the African country
-    into confusion amid widespread attacks on financial services firms.
-  source: Dark Reading
-- title: '[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu,
-    Dec 3rd)'
-  link: https://isc.sans.edu/diary/rss/33546
-  published: '2026-12-03T03:17:01Z'
-  summary: '&#;x26;#;x5b;This is a Guest Diary by Trevor Renner, an ISC intern as
-    part of the SANS.edu Bachelor&#;x26;#;39;s Degree in Applied Cybersecurity (BACS)
-    program &#;x26;#;x5b;1].'
-  source: SANS Internet Storm Center
-- title: ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202,
-    (Thu, Dec 3rd)
-  link: https://isc.sans.edu/diary/rss/33572
-  published: '2026-12-03T02:00:03Z'
-  summary: Threat intelligence update from this source.
-  source: SANS Internet Storm Center
-- title: Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats
-  link: https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats
-  published: '2026-12-02T21:57:23Z'
-  summary: Gamers who took the bait were directed to download information-stealing
-    malware disguised as cheats and tools for popular games.
-  source: Dark Reading
-- title: Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without
-    User Interaction
-  link: https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html
-  published: '2026-12-02T21:00:43Z'
-  summary: Three security flaws fixed in Android 17 QPR2 could let an attacker run
-    code on a device without any action from its user, according to the CVE descriptions
-    Google wrote for them. They sit among 85 flaws the company disclosed yesterday
-    in the quarterly release's security notes, and a device is protected once it runs
-    QPR2 with a security patch level of 2026-12-01 or later. Two of them could be
-  source: The Hacker News
-- title: Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP
-  link: https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp
-  published: '2026-12-02T20:53:15Z'
-  summary: AI agents hit subscriber data in seven minutes, but that same speed and
-    adaptation also left a bigger footprint for defenders to catch.
-  source: Dark Reading
-- title: HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover
-    and Data Access
-  link: https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html
-  published: '2026-12-02T20:27:04Z'
-  summary: 'Hewlett Packard Enterprise (HPE) has shipped security updates for two
-    maximum-severity security flaws in Networking Central On-Premises (COP) that,
-    if successfully exploited, could allow an attacker to seize control of affected
-    devices and access sensitive information. The vulnerabilities are listed below
-    - CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability
-    that'
-  source: The Hacker News
-- title: SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)
-  link: https://isc.sans.edu/diary/rss/33570
-  published: '2026-12-02T20:15:39Z'
-  summary: People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may
-    have created a local account for it using the account name from a setup guide.
-    Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames,
-    claude and openclaw, far more often than before.
-  source: SANS Internet Storm Center
-- title: When a "significant" cryptographic weakness is not a critical cyber security
-    issue, (Tue, Dec 1st)
-  link: https://isc.sans.edu/diary/rss/33562
-  published: '2026-12-02T19:03:55Z'
-  summary: Over the past couple of months, we've seen quite a few examples of AI-assisted
-    research yielding results, which had previously eluded human researchers â€“ whether
-    in the form of identification of vulnerabilities in the Linux kernel[1], discovery
-    of new exploitation vectors for vulnerabilities in PHP[2], or â€“ somewhat outside
-    of the realm of cyber security, though not entirely unrelated to it â€“ the recent
-    proof of the Riemann hypothesis[3,4] and the reported proof of the VP â‰  VNP
-    conjecture[5].
-  source: SANS Internet Storm Center
-- title: New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation
-  link: https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html
-  published: '2026-12-02T19:00:23Z'
-  summary: 'The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20
-    to address seven security vulnerabilities, including a critical security flaw
-    that could potentially enable remote code execution. The vulnerability, tracked
-    as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed
-    K. Fathy, head of cybersecurity at Robusta Technology Group. It''s an incomplete
-    fix'
-  source: The Hacker News
-- title: 'Foundational Doesn''t Mean Easy: The Security Questions Business Leaders
-    Should Ask About AI'
-  link: https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html
-  published: '2026-12-02T17:00:00Z'
-  summary: Almost every time I talk with people about AI, it's being pushed from the
-    top down. Leadership decides the company needs it, and people in HR, finance,
-    legal, and business development are expected to start using new tools. It rarely
-    starts from the bottom up, and that gap shapes how those teams think about security.
-    People get so wrapped up in the complexity of these technologies that they
-  source: The Hacker News
-- title: Lawmakers Probe Data Security at ID Verification Firms
-  link: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
-  published: '2026-12-02T15:17:48Z'
-  summary: Lawmakers in the House and Senate are investigating the data security and
-    privacy practices of leading ID verification companies, following the recent data
-    breach at IDScan.net that exposed digital scans of more than 153 million drivers
-    licenses from people in the United States and Canada. Meanwhile, a study examining
-    more than two dozen vendors in the ID verification kiosk market finds many do
-    not publish information about their image handling and retention policies, and
-    that these decisions are often left up to commercial customers and system integrators.
-  source: Krebs on Security
-- title: New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens
-  link: https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html
-  published: '2026-12-02T14:56:17Z'
-  summary: Cybersecurity researchers have disclosed details of a new Android malware
-    family called TZRat that's capable of taking control of infected devices and streaming
-    the victim's screen to a remote server. Campaigns distributing the malware have
-    targeted Android device users in Romania and the U.A.E. toward the end of September
-    and the beginning of October 2026, according to Slovak cybersecurity
-  source: The Hacker News
-- title: Artex Flaw Turns Websites Into Platforms for Attacker Commands
-  link: https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands
-  published: '2026-12-02T14:46:10Z'
-  summary: A prompt-injection vulnerability in the AI penetration testing tool enables
-    the execution of shell commands through malicious instructions on a website.
-  source: Dark Reading
-- title: Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers
-    in 13 Minutes
-  link: https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html
-  published: '2026-12-02T11:52:12Z'
-  summary: Microsoft has disclosed details of a "rapid, adaptive intrusion" at an
-    unspecified internet service provider (ISP) that involved the use of an artificial
-    intelligence (AI)-native security testing platform called CyberStrikeAI. "The
-    techniques were largely familiar, but the operation placed PHP shells on three
-    peer servers within 13 minutes and repeatedly adjusted credentials, tools, and
-    routes
-  source: The Hacker News
-- title: API Security Weaknesses Trigger Massive Welfare Fraud in South Africa
-  link: https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa
-  published: '2026-12-02T07:00:00Z'
-  summary: Fraudsters used an insecure application process to claim nearly half of
-    all accounts for young adults on one Social Security program.
-  source: Dark Reading
-- title: ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200,
-    (Wed, Dec 2nd)
-  link: https://isc.sans.edu/diary/rss/33566
-  published: '2026-12-02T02:00:02Z'
-  summary: Threat intelligence update from this source.
-  source: SANS Internet Storm Center
-- title: WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks
-    Spread
-  link: https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
-  published: '2026-12-01T22:20:26Z'
-  summary: Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices
-    to the latest version following the discovery of malware being used to infect
-    vulnerable iPhones running older versions of the mobile operating system. "A vulnerability
-    in older versions of iOS allows malware to compromise your iPhone simply by visiting
-    a malicious website, putting all your apps, including WhatsApp, at
-  source: The Hacker News
-- title: Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure
-    Boot
-  link: https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
-  published: '2026-12-01T22:01:45Z'
-  summary: AI models at Google and Anthropic independently found a critical flaw in
-    EDK II's network-boot code months before its October disclosure, the two companies
-    said in accounts published last week and on Monday. The 18-year-old bug, tracked
-    as CVE-2026-97631, allows an attacker who can reach a machine over the network
-    while it boots to run code on it before the operating system loads. In lab
-  source: The Hacker News
-- title: Canada Spots AI Threats to Government Networks
-  link: https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks
-  published: '2026-12-01T21:33:10Z'
-  summary: Officials plan precautionary website shutdowns as AI-enabled attacks targeting
-    government systems surface in Canada and other countries.
-  source: Dark Reading
-- title: Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers'
-    API Keys
-  link: https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html
-  published: '2026-12-01T21:10:23Z'
-  summary: A flaw in Docker Sandboxes, which runs AI coding agents inside isolated
-    virtual machines, meant a third-party agent kit could steal the API keys the product
-    is designed to keep out of the agent's reach. After one approval from the developer,
-    a later update to that kit could send their real Anthropic, OpenAI, or GitHub
-    key to a server the attacker controls, with no new prompt, Endor Labs
-  source: The Hacker News
-- title: ArtexPot Looks to Turn Tables on AI Pen Testing Tool
-  link: https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool
-  published: '2026-12-01T21:09:18Z'
-  summary: Researchers developed a new honeypot system designed to hijack malicious
-    Artex agents from inside their own containers.
-  source: Dark Reading
-- title: Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware
-    Lures
-  link: https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html
-  published: '2026-12-01T18:06:27Z'
-  summary: Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat
-    pages that steer users toward malware, and the one payload recovered so far is
-    a Windows program built to steal browser passwords, cookies, and gaming sessions.
-    Software supply chain security company JFrog said today it identified 3,501 Hugging
-    Face Spaces, the AI platform's hosted app pages, linked to 1,559
-  source: The Hacker News
-- title: 3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control
-  link: https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html
-  published: '2026-12-01T17:03:30Z'
-  summary: 'Growth is a double-edged sword in the MSSP business. Every new customer
-    brings recurring revenue but also more alerts, investigations, reporting obligations,
-    and operational expenses. Security leaders face a difficult balancing act: maintaining
-    high detection standards, meeting SLAs, retaining skilled analysts, and protecting
-    profit margins in an increasingly competitive market. Hiring more'
-  source: The Hacker News
-- title: ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets
-  link: https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html
-  published: '2026-12-01T15:53:27Z'
-  summary: ARTEX, the autonomous AI penetration-testing tool that criminals have used
-    this year to break into banks and other organizations worldwide, can be compromised
-    by the systems it is sent to attack. In controlled lab tests published late last
-    week, two security teams separately got it to run code they planted on the systems
-    it was told to scan. In the tested setup, that code ran as root inside
-  source: The Hacker News
-- title: Pro-Iran Adversary Builds Attack Platform to Target US Water Systems
-  link: https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems
-  published: '2026-12-01T15:42:30Z'
-  summary: CyberAv3ngers has shifted attack operations from defacements of industrial
-    displays to taking control of OT systems running PLCs from various vendors.
-  source: Dark Reading
-- title: New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political
-    Prisoners
-  link: https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html
-  published: '2026-12-01T15:07:01Z'
-  summary: Members of Azerbaijani civil society have been the target of a campaign
-    designed to deliver a previously undocumented Windows malware family called Protopterus.
-    According to a joint investigation by Access Now's Digital Security Helpline,
-    the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware
-    has been distributed via spear-phishing attacks to family members and
-  source: The Hacker News
-- title: USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without
-    Login
-  link: https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html
-  published: '2026-12-01T13:08:25Z'
-  summary: A crafted USB device can make an unpatched Linux machine run an attacker's
-    command as root, without anyone logging in, mounting a drive, or clicking anything,
-    researchers at Drivesec showed yesterday. The flaw, dubbed "USB2Shell," is in
-    the Linux kernel, which scans a USB storage device the moment it is plugged in,
-    before anyone signs in. It was fixed in the kernel in September and published
-    as
-  source: The Hacker News
-- title: Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted
-    Attack
-  link: https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html
-  published: '2026-12-01T11:56:48Z'
-  summary: A breach of Canada's online system for military and strategic export permits
-    was uncovered last Wednesday, during weeks of unauthorized activity on federal
-    networks that the government suspects involved AI-enabled tools. Global Affairs
-    Canada, the country's foreign ministry, took the system, New Export Controls Online
-    (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister
-  source: The Hacker News
-- title: Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code
-    Execution
-  link: https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
-  published: '2026-12-01T11:50:22Z'
-  summary: Threat actors are actively exploiting a newly patched critical security
-    flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked
-    as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions
-    of the plugin prior to version 3.24.2, which was released on November 19, 2026.
-    According to WP Rocket's website, the premium caching plugin is used by more
-  source: The Hacker News
-- title: 'The times, they are a-changing: A look at evolving third-party testing in
-    the agentic AI era'
-  link: https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/
-  published: '2026-12-01T11:00:00Z'
-  summary: Third-party security product testing matters now more than ever. As capabilities
-    develop and exploitation windows shrink, Talos proposes a future model for continuous
-    independent assurance.
-  source: Cisco Talos
-- title: Google to Let Users Stop AI Training on Their Data Without Losing Search
-    History
-  link: https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html
-  published: '2026-12-01T10:57:31Z'
-  summary: Google on Monday said it's introducing a new granular setting that gives
-    users more control of their data, allowing them to opt out of their data being
-    used to train artificial intelligence (AI) models while keeping their search history
-    enabled. "With this update, you can keep your Search Services History on and opt
-    out of having your future activity in Search services (including Google Search
-  source: The Hacker News
-- title: Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two
-    Flaws
-  link: https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html
-  published: '2026-12-01T10:40:24Z'
-  summary: 'The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday
-    added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to
-    its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-    The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A
-    use of cryptographically weak pseudo-random number generator'
-  source: The Hacker News
-- title: Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From
-    Practical
-  link: https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html
-  published: '2026-12-01T07:59:47Z'
-  summary: A quantum algorithm found by Anthropic's unreleased Claude models can,
-    in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than
-    any previously known method as key sizes grow, the company said yesterday. The
-    two schemes are the standards meant to keep data safe from future quantum computers.
-    An independent group of 21 cryptographers who assessed the results found no
-  source: The Hacker News
-- title: New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware
-  link: https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html
-  published: '2026-11-30T23:23:41Z'
-  summary: Cybersecurity researchers have disclosed details of a technique called
-    Weight2Shell that causes two machines running the same artificial intelligence
-    (AI) model and loading identical weights to produce different behavior. The demonstration,
-    detailed by CertiK, aims to subvert the assumption that two systems loading the
-    same weights get the same model. The Web3 security services provider
-  source: The Hacker News
-- title: Proofpoint's Varonis Bet Hinges on Taming AI Agents
-  link: https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents
-  published: '2026-11-30T23:02:20Z'
-  summary: The Proofpoint-Varonis combination pairs email and data security to control
-    what AI agents can reach. Analysts say the "intent-based" approach faces a tough
-    test.
-  source: Dark Reading
-- title: Android Fraud Toolkit Puts 182 Banks in Crosshairs
-  link: https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs
-  published: '2026-11-30T22:09:52Z'
-  summary: Godfather Tech's Android malware joins a growing number of mobile crimeware
-    tools using AI to assess a victim's financial standing.
-  source: Dark Reading
-- title: GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate
-    Bandwidth-Sharing Apps
-  link: https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html
-  published: '2026-11-30T22:08:52Z'
-  summary: A botnet called GreedyRat has spent years hijacking cheap Android TV boxes
-    and selling their owners' internet bandwidth, XLab, the threat research team of
-    Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly
-    runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app,
-    Honeygain, and Repocket, which pay for traffic routed through home internet
-  source: The Hacker News
-- title: easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key
-    Misuse Reported
-  link: https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html
-  published: '2026-11-30T21:32:56Z'
-  summary: A breach at easyDNS has exposed the AWS keys customers stored with the
-    Canadian domain registrar and DNS provider, along with customer contact data and
-    password hashes from its easyMail service. The company said it found an unauthorized
-    login to its own AWS account last Wednesday morning, the same morning customers
-    reported unauthorized use of their stored keys. Anyone who keeps an AWS key in
-  source: The Hacker News
-- title: 'The CISO''s Evolving Role: From Risk to Resilience'
-  link: https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience
-  published: '2026-11-30T20:48:18Z'
-  summary: In this video, Renee Guttmann, longtime former CISO, reflects on more than
-    three decades in cybersecurity, sharing lessons on building security programs
-    at major global companies and how being a cyber leader has changed.
-  source: Dark Reading
-- title: '⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the
-    Encryption Backdoor Battle'
-  link: https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
-  published: '2026-11-30T20:46:38Z'
-  summary: A job interview, a payment email, a software update. It's getting harder
-    to tell which parts of a normal workday need a second look. Even a real login
-    page can be part of a scam, and a trusted developer account can become a way into
-    production systems. Some of this week's security holes have been around for years.
-    Others survived previous fixes. Criminals are selling access to corporate
-  source: The Hacker News
-- title: '''React2Keys'' Campaign Plunders Org Credentials via React2Shell'
-  link: https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell
-  published: '2026-11-30T19:36:32Z'
-  summary: An attacker automated the exploitation of the critical React2Shell Next.js
-    flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems
-    across 400-plus organizations.
-  source: Dark Reading
-- title: 'The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights'
-  link: https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026
-  published: '2026-11-30T19:15:23Z'
-  summary: Key takeaways for security teams from the cloud-native community with new
-    open source tools for secure agentic AI adoption.
-  source: Dark Reading
-- title: '''TrojanPony'' Targets AI Coding Tools, Sends Malware Galloping Across 400+
-    Repos'
-  link: https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos
-  published: '2026-11-30T15:48:50Z'
-  summary: Attackers are threatening the software supply chain via poisoned coding-agent
-    skills and plug-ins, and MopsStealer infections are still spreading.
-  source: Dark Reading
-- title: Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight
-    AI Data Risks
-  link: https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks
-  published: '2026-11-27T15:27:20Z'
-  summary: The security startup consolidates four legacy security tools into an autonomous
-    platform that uses context-aware AI to trace sensitive data lineage, analyze user
-    intent, and automatically remediate threats across enterprise environments.
-  source: Dark Reading
-- title: Cyprus Becomes Espionage Target for Iranian Hackers
-  link: https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers
-  published: '2026-11-26T08:00:00Z'
-  summary: A previously undocumented Iranian threat group called "Volant Manticore"
-    is targeting Cypriot organizations as part of an intelligence-gathering effort
-    for Tehran.
-  source: Dark Reading
-- title: Oh, is it Thanksgiving? I hadn’t noticed!
-  link: https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/
-  published: '2026-11-25T19:00:00Z'
-  summary: In true Thanksgiving fashion, David has a few thank-yous to give to the
-    cybersecurity community (and a few choice words for threat actors).
-  source: Cisco Talos
-- title: Attackers Target .NET Developers With Poisoned Job Assessments
-  link: https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments
-  published: '2026-11-25T15:48:04Z'
-  summary: Researchers discovered 13 malicious NuGet packages as part of a fake recruitment
-    campaign that spreads malware and gives attackers access to developers' machines.
-  source: Dark Reading
-- title: It's a Bot World. We're Just Living in It
-  link: https://www.darkreading.com/cyber-risk/bot-world-just-living
-  published: '2026-11-25T15:20:27Z'
-  summary: Bot detection has become a losing game. Security teams need to limit privileged
-    access for humans and their machine counterparts equally.
-  source: Dark Reading
-- title: 'Cyber Insurers See New Divide: AI Defense ''Haves'' & ''Have Nots'''
-  link: https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide
-  published: '2026-11-25T15:00:00Z'
-  summary: 'Dark Reading Confidential Episode 23: Cyber insurers share their view
-    of the AI-driven threat landscape and how mounting challenges are putting pressure
-    on both sides of the policy, leaving the current model unsustainable.'
-  source: Dark Reading
-- title: AI Is Exposing Problems Security Has Lived With for Years
-  link: https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years
-  published: '2026-11-25T14:06:06Z'
-  summary: At Cyber Week 2026, conversations centered on how AI is cutting the time
-    security teams have to respond to threats and exposing gaps in how organizations
-    detect and fix risks.
-  source: Dark Reading
-- title: Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing
-  link: https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing
-  published: '2026-11-25T14:00:00Z'
-  summary: From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks
-    are increasingly affecting industrial systems throughout the region.
-  source: Dark Reading
-- title: 'The Great Escape: Tradecraft insights from an agentic swarm'
-  link: https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/
-  published: '2026-11-25T11:00:00Z'
-  summary: The OpenAI-linked swarm activity in 2026 is fully traceable through public
-    records. This blog analyzes its tradecraft and compares it to early signals and
-    behaviors from current agentic attack activity seen in the wild.
-  source: Cisco Talos
-- title: Securing Grandma's groceries with Pierre Cadieux
-  link: https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/
-  published: '2026-11-25T11:00:00Z'
-  summary: Pierre takes us back to his early days on help desks in the 90s, where
-    learning to correlate logs between Windows and Unix systems sparked the curiosity
-    that eventually led him to security.
-  source: Cisco Talos
-- title: What Chasing the Holy Grail of Hacking Was Like
-  link: https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking
-  published: '2026-11-24T23:30:19Z'
-  summary: Xint.io's Brian Pak shares how an AI system his team built surfaced a critical,
-    unauthenticated remote-code-execution path in nginx in just 90 minutes — and why
-    finding it raised bigger questions about the future of vulnerability research.
-  source: Dark Reading
